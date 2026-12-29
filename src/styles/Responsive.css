@@ -1,0 +1,19 @@
+@media(max-width:760px) {
+  .navbar {
+    height: 106px !important;
+    padding: 15px 17px 0 !important;
+    align-items: flex-start !important
+  }
+
+  .navbar .search-box {
+    position: absolute;
+    top: 62px;
+    left: 15px;
+    right: 15px;
+    height: 34px;
+    max-width: none;
+    z-index: 1;
+    opacity: 1;
+    pointer-events: auto
+  }
+}

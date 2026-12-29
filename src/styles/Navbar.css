@@ -1,0 +1,272 @@
+.promo-bar {
+    height: 29px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: #312d29;
+    color: #fff9f0;
+    font-size: 8px;
+    letter-spacing: .7px
+}
+
+.promo-bar b {
+    color: #f0bc8c;
+    font-size: 8px;
+    letter-spacing: 1px
+}
+
+.navbar {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    padding: 0 clamp(20px, 5.2vw, 82px);
+    gap: clamp(20px, 3vw, 50px);
+    background: #fffefa;
+    border-bottom: 1px solid #eeeae3;
+    position: sticky;
+    top: 0;
+    z-index: 20
+}
+
+.logo {
+    text-decoration: none;
+    display: flex;
+    align-items: center
+}
+
+.nav-links {
+    display: flex;
+    align-items: stretch;
+    align-self: stretch;
+    gap: clamp(12px, 2vw, 30px);
+    white-space: nowrap
+}
+
+.nav-links a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #36342f;
+    font-family: 'Manrope', sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .55px;
+    border-bottom: 3px solid transparent;
+    padding-top: 3px
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    border-bottom-color: #db8666
+}
+
+.nav-links sup {
+    color: #dc685d;
+    font-size: 7px;
+    margin-left: 4px;
+    align-self: center
+}
+
+.search-box {
+    height: 38px;
+    flex: 1;
+    max-width: 355px;
+    min-width: 130px;
+    margin-left: auto;
+    background: #f4f3f0;
+    border: 1px solid #efede8;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 11px;
+    color: #817b74
+}
+
+.search-box input {
+    border: 0;
+    outline: 0;
+    background: transparent;
+    min-width: 0;
+    flex: 1;
+    font-size: 10px;
+    color: #393631
+}
+
+.search-box input::placeholder {
+    color: #8e8982
+}
+
+.search-box button {
+    background: none;
+    border: 0;
+    color: #827970;
+    font-size: 20px;
+    line-height: 1;
+    padding: 0
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px
+}
+
+.nav-icons>a {
+    min-width: 39px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    text-decoration: none;
+    color: #36342f;
+    font-size: 8px;
+    font-weight: 600
+}
+
+.nav-icons>a>svg,
+.nav-icon-wrap>svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 1.6
+}
+
+.nav-icon-wrap {
+    position: relative;
+    height: 18px
+}
+
+.nav-icon-wrap i {
+    font-size: 7px;
+    font-style: normal;
+    color: white;
+    background: #e56c66;
+    position: absolute;
+    right: -8px;
+    top: -5px;
+    min-width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    padding: 0 2px
+}
+
+.mobile-menu {
+    display: none;
+    border: 0;
+    background: none;
+    padding: 4px;
+    color: #393631
+}
+
+.mobile-menu svg {
+    width: 21px;
+    height: 21px
+}
+
+@media(max-width:1050px) {
+    .navbar {
+        gap: 20px;
+        padding-inline: 24px
+    }
+
+    .nav-links {
+        gap: 15px
+    }
+
+    .nav-links a {
+        font-size: 8px
+    }
+
+    .search-box {
+        max-width: 250px
+    }
+
+    .nav-icons {
+        gap: 12px
+    }
+}
+
+@media(max-width:760px) {
+    .promo-bar {
+        font-size: 7px;
+        letter-spacing: .3px
+    }
+
+    .promo-bar b {
+        font-size: 7px
+    }
+
+    .navbar {
+        height: 64px;
+        padding: 0 17px;
+        gap: 13px
+    }
+
+    .mobile-menu {
+        display: block;
+        order: 0
+    }
+
+    .navbar>.logo {
+        order: 1
+    }
+
+    .brand-mark {
+        width: 34px;
+        height: 34px;
+        font-size: 25px
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        bottom: auto;
+        background: #fffefa;
+        padding: 7px 18px 18px;
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 8px 18px #0000000d;
+        flex-direction: column;
+        gap: 0;
+        align-items: stretch
+    }
+
+    .nav-links.nav-open {
+        display: flex
+    }
+
+    .nav-links a {
+        padding: 14px 4px;
+        border-bottom: 1px solid #efede8
+    }
+
+    .search-box {
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        height: 43px;
+        max-width: none;
+        z-index: -1;
+        opacity: 0;
+        pointer-events: none
+    }
+
+    .nav-icons {
+        margin-left: auto;
+        gap: 12px
+    }
+
+    .nav-icons>a {
+        min-width: 30px;
+        font-size: 7px
+    }
+
+    .nav-icons>a:first-child {
+        display: none
+    }
+}
